@@ -5,7 +5,7 @@ body {
     justify-content: center;
     align-items: center;
     background-image: url("bkgd.jpeg");
-    font-family: "Pixelify Sans";
+    font-family: "Jersey 10", sans-serif;
 }
 
 /* Envelope Screen */
