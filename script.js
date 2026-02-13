@@ -60,9 +60,9 @@ noBtn.addEventListener("mouseover", () => {
 // YES is clicked
 
 yesBtn.addEventListener("click", () => {
-    title.textContent = "Yippeeee!";
+    title.textContent = "Yayayayayay!";
 
-    catImg.src = "cat_dance.gif";
+    catImg.src = "pixel_art_large.png";
 
     document.querySelector(".letter-window").classList.add("final");
 
